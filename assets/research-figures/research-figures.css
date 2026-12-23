@@ -79,10 +79,11 @@
 
 .rf-figure {
   margin: 0;
+  margin-top: auto;
   display: flex;
   flex-direction: column;
   background: var(--paper, #F7F3EF);
-  border-bottom: 1px solid var(--rule-soft, #C9D0D8);
+  border-top: 1px solid var(--rule-soft, #C9D0D8);
 }
 
 .rf-stage {
@@ -185,7 +186,8 @@
 }
 
 .rf-body {
-  padding: 1.15rem 1.25rem 1.25rem;
+  flex: 1 1 auto;
+  padding: 1.15rem 1.25rem 1.15rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;

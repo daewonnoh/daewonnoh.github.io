@@ -16,6 +16,12 @@ function createCardMarkup(config) {
     .join('');
 
   return `
+    <div class="rf-body">
+      <p class="rf-eyebrow">${config.eyebrow}</p>
+      <h3 class="rf-title">${config.title}</h3>
+      <p class="rf-desc">${config.description}</p>
+      ${linksHtml ? `<div class="rf-links">${linksHtml}</div>` : ''}
+    </div>
     <figure class="rf-figure">
       <div class="rf-stage" role="img" aria-label="${config.title}">
         <svg class="rf-svg-backdrop" viewBox="0 0 480 240" aria-hidden="true" focusable="false"></svg>
@@ -29,12 +35,6 @@ function createCardMarkup(config) {
         </div>
       </div>
     </figure>
-    <div class="rf-body">
-      <p class="rf-eyebrow">${config.eyebrow}</p>
-      <h3 class="rf-title">${config.title}</h3>
-      <p class="rf-desc">${config.description}</p>
-      ${linksHtml ? `<div class="rf-links">${linksHtml}</div>` : ''}
-    </div>
   `;
 }
 
