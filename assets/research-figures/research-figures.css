@@ -63,6 +63,7 @@
 
 .rf-card {
   container-type: inline-size;
+  margin: 0;
   display: flex;
   flex-direction: column;
   border: 1px solid var(--rule-soft, #C9D0D8);
