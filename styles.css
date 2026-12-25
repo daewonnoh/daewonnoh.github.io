@@ -2181,6 +2181,9 @@ a.hero-tile:focus-visible { outline: 2px solid #1648d4; outline-offset: 2px; }
 }
 
 /* Research page: AI Tools & Projects visual showcase (Layout A: 2 flagship + 3 compact) */
+#tools > .lead {
+  max-width: none;
+}
 .tools-showcase {
   display: flex;
   flex-direction: column;
