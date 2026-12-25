@@ -2179,3 +2179,144 @@ a.hero-tile:focus-visible { outline: 2px solid #1648d4; outline-offset: 2px; }
     grid-template-columns: 1fr;
   }
 }
+
+/* Research page: AI Tools & Projects visual showcase (Layout A: 2 flagship + 3 compact) */
+.tools-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.15rem;
+}
+.tools-row-featured {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.tools-row-compact {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, .58);
+  border: 1px solid rgba(17, 18, 22, .2);
+  color: var(--ink);
+  text-decoration: none;
+  overflow: hidden;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.tool-card:hover,
+.tool-card:focus-visible {
+  border-color: #1648d4;
+  box-shadow: 0 8px 24px rgba(22, 72, 212, .09);
+  transform: translateY(-2px);
+}
+.tool-card-media {
+  display: block;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(17, 18, 22, .12);
+  background: #ede9e3;
+}
+.tool-card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .35s ease;
+}
+.tool-card:hover .tool-card-media img,
+.tool-card:focus-visible .tool-card-media img {
+  transform: scale(1.03);
+}
+.tool-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1rem 1.15rem 1.1rem;
+}
+.tools-row-compact .tool-card-body {
+  padding: .85rem 1rem .95rem;
+}
+.tool-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-bottom: .45rem;
+}
+.tool-card-num {
+  color: #686460;
+  font-size: .68rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+.tool-card-badge {
+  color: #1648d4;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.tool-card-badge-muted {
+  color: #686460;
+}
+.tool-card-title {
+  font-family: Georgia, "Noto Serif KR", serif;
+  font-size: 1.32rem;
+  font-weight: 500;
+  letter-spacing: -.04em;
+  line-height: 1.28;
+  color: var(--ink);
+  transition: color .2s ease;
+}
+.tools-row-compact .tool-card-title {
+  font-size: 1.1rem;
+}
+.tool-card:hover .tool-card-title,
+.tool-card:focus-visible .tool-card-title {
+  color: #1648d4;
+}
+.tool-card-desc {
+  margin: .5rem 0 0;
+  color: #55524e;
+  font-size: .82rem;
+  line-height: 1.62;
+}
+.tools-row-compact .tool-card-desc {
+  font-size: .78rem;
+  line-height: 1.58;
+}
+.tool-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin: auto 0 0;
+  padding-top: .75rem;
+  margin-top: .85rem;
+  border-top: 1px solid rgba(17, 18, 22, .14);
+  font-size: .72rem;
+  color: #686460;
+}
+.tool-card-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+}
+.tool-card-meta strong {
+  font-weight: 700;
+  color: #46433f;
+}
+@media (max-width: 900px) {
+  .tools-row-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .tools-row-featured,
+  .tools-row-compact {
+    grid-template-columns: 1fr;
+  }
+}
